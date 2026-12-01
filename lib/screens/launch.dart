@@ -79,10 +79,10 @@ class _LaunchScreenState extends State<LaunchScreen> {
           ]),
         ),
         isHome: true,
-        actions: <HybridAction>[
-          HybridAction(
+        actions: <EzHybridAction>[
+          EzHybridAction(
             label: config.ezL10n.gSettings,
-            icon: Icons.settings,
+            icon: EzIcon(config, Icons.settings),
             onPressed: () => context.pushNamed(settingsScreenName),
           ),
         ],

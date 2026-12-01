@@ -83,8 +83,12 @@ class SettingsHubScreen extends StatelessWidget {
           ),
         ),
         settingsA11: true,
-        actions: <HybridAction>[
-          const HybridAction(label: appName, icon: Icons.settings, onPressed: null),
+        actions: <EzHybridAction>[
+          EzHybridAction(
+            label: appName,
+            icon: EzIcon(config, Icons.settings),
+            onPressed: null,
+          ),
         ],
         settingsFABs: <Widget>[
           // Rebuild (conditional)

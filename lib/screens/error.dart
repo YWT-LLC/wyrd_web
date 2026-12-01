@@ -48,7 +48,7 @@ class _ErrorScreenState extends State<ErrorScreen> {
               ],
             ),
           ),
-          actions: <HybridAction>[],
+          actions: <EzHybridAction>[],
         ),
       );
 }
